@@ -52,7 +52,7 @@ export default function CategorySlider() {
   return (
     <section className="py-10 bg-white">
       <div className="container mx-auto px-4">
-        <h3 className="text-xl font-semibold mb-6">Shop by Categories</h3>
+        <h3 className="text-xl font-semibold mb-6">Shop by Categorie's</h3>
 
         <Swiper
           modules={[Navigation]}
