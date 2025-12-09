@@ -52,7 +52,7 @@ export default function CategorySlider() {
   return (
     <section className="py-10 bg-white">
       <div className="container mx-auto px-4">
-        <h3 className="text-xl font-semibold mb-6">Shop by Categorie's</h3>
+        <h3 className="text-xl font-semibold mb-6">Shop by Categories</h3>
 
         <Swiper
           modules={[Navigation]}
@@ -64,7 +64,6 @@ export default function CategorySlider() {
             768: { slidesPerView: 4.5 },
             1024: { slidesPerView: 6 },
           }}
-          className="category-slider"
         >
           {categories.map((cat, index) => (
             <SwiperSlide key={index}>
@@ -79,12 +78,13 @@ export default function CategorySlider() {
                     className="object-contain w-full h-full"
                   />
                 </div>
-<h5
-  className="mt-2 text-center font-medium border border-blue-600 rounded-lg 
-             hover:bg-blue-950 hover:text-white transition"
->
-  {cat.name}
-</h5>
+
+                <h5
+                  className="mt-2 text-center font-medium border border-blue-600 
+                  rounded-lg hover:bg-blue-950 hover:text-white transition px-2 py-1"
+                >
+                  {cat.name}
+                </h5>
               </a>
             </SwiperSlide>
           ))}
