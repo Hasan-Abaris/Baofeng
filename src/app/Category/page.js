@@ -1,12 +1,14 @@
-import CategorySlider from '@/components/CategorySlider'
-import React from 'react'
+"use client";
+
+import React from "react";
+import CategorySlider from "@/components/CategorySlider";
 
 function Categorypage() {
   return (
     <div>
-      <CategorySlider/>
+      <CategorySlider />
     </div>
-  )
+  );
 }
 
-export default Categorypage
+export default Categorypage;
